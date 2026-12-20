@@ -1,10 +1,11 @@
 {
   "schema": 1,
   "hotUpdate": true,
-  "pageVersion": 2,
+  "pageVersion": 1,
+  "pageUrl": "https://cdn.jsdelivr.net/gh/Lew-key/shuzi-lab-remote@main/page.html",
   "minAppVersion": 1,
-  "announcement": "",
-  "noticeOn": false,
+  "announcement": "已接入后台实时配置・数据仅供统计学习参考",
+  "noticeOn": true,
   "noticeColor": "#e9c46a",
-  "updatedAt": "2026-12-20T13:00:00+08:00"
+  "updatedAt": "2026-12-20T13:05:00+08:00"
 }
